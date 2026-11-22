@@ -3,7 +3,7 @@
 
 backend:
   name: github
-  repo: torytomaja/handmadebyronnie
+  repo: torytomaja/handmadebyronnie-strona
   branch: main
 
 locale: pl
