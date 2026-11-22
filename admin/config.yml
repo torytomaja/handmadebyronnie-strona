@@ -1,0 +1,156 @@
+# Ustawienia panelu /admin (Sveltia CMS).
+# Żeby dodać nową opcję filtra (np. nowy motyw), dopisz ją w odpowiedniej liście "options" poniżej.
+
+backend:
+  name: github
+  repo: torytomaja/handmadebyronnie
+  branch: main
+
+locale: pl
+logo_url: /images/kot.png
+media_folder: images/produkty
+public_folder: /images/produkty
+
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: "-"
+
+collections:
+  # ---------------- BIŻUTERIA ----------------
+  - name: produkty
+    label: Biżuteria
+    label_singular: produkt
+    description: Każdy produkt to jedna karta w portfolio. Pierwsze zdjęcie jest zdjęciem głównym.
+    folder: content/produkty
+    create: true
+    delete: true
+    format: json
+    extension: json
+    identifier_field: tytul
+    slug: "{{tytul}}"
+    summary: "{{tytul}} – {{kategoria}}"
+    sortable_fields: [data, tytul, kategoria, cena]
+    view_filters:
+      - { label: Naszyjniki, field: kategoria, pattern: Naszyjniki }
+      - { label: Bransoletki, field: kategoria, pattern: Bransoletki }
+      - { label: Kolczyki, field: kategoria, pattern: Kolczyki }
+      - { label: Breloczki, field: kategoria, pattern: Breloczki }
+      - { label: Komplety, field: kategoria, pattern: Komplety }
+      - { label: Sprzedane, field: status, pattern: sprzedany }
+    fields:
+      - { label: Nazwa, name: tytul, widget: string }
+      - label: Kategoria
+        name: kategoria
+        widget: select
+        options: [Naszyjniki, Bransoletki, Kolczyki, Breloczki, Komplety, Inne]
+        dropdown_threshold: 10
+      - label: Zdjęcia
+        name: zdjecia
+        widget: list
+        hint: Pierwsze zdjęcie pokazuje się w katalogu. Kolejność zmienisz, przeciągając zdjęcia.
+        field: { label: Zdjęcie, name: zdjecie, widget: image }
+      - { label: Opis, name: opis, widget: text, required: false }
+      - label: Cena (zł)
+        name: cena
+        widget: number
+        value_type: float
+        min: 0
+        required: false
+        hint: Zostaw puste, jeśli nie chcesz pokazywać ceny.
+      - label: Dostępność
+        name: status
+        widget: select
+        options: [dostępny, na zamówienie, sprzedany]
+        default: dostępny
+        dropdown_threshold: 5
+      - label: Motyw
+        name: motywy
+        widget: select
+        multiple: true
+        required: false
+        dropdown_threshold: 50
+        options: [kwiaty, owoce, paproć, zodiak, księżyce i słońca, zwierzątka i robaczki, abstrakcyjne, drewno]
+      - label: Estetyki
+        name: estetyki
+        widget: select
+        multiple: true
+        required: false
+        dropdown_threshold: 50
+        options: [baśniowe, gry, anime, dark academia]
+      - label: Kolor metalu
+        name: metal
+        widget: select
+        multiple: true
+        required: false
+        dropdown_threshold: 10
+        hint: Zaznacz oba, jeśli produkt jest dostępny w obu wersjach.
+        options: [złoto, srebro]
+      - { label: Wymiary, name: wymiary, widget: string, required: false, hint: "np. zawieszka 3 × 2 cm, łańcuszek 45 cm" }
+      - { label: Pokaż na stronie głównej, name: wyrozniony, widget: boolean, default: false, required: false }
+      - { label: Data dodania, name: data, widget: datetime, time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD", default: "{{now}}" }
+
+  # ---------------- PROJEKTY SZYCIOWE (na razie ukryte na stronie) ----------------
+  - name: projekty
+    label: Projekty szyciowe
+    label_singular: projekt
+    description: Zakładka pojawi się w menu po włączeniu jej w „Ustawienia strony”.
+    folder: content/projekty
+    create: true
+    delete: true
+    format: json
+    extension: json
+    identifier_field: tytul
+    slug: "{{tytul}}"
+    media_folder: /images/projekty
+    public_folder: /images/projekty
+    fields:
+      - { label: Nazwa, name: tytul, widget: string }
+      - label: Rodzaj
+        name: kategoria
+        widget: select
+        options: [Przeróbka, Uszyte od zera, Inne]
+        dropdown_threshold: 5
+      - label: Zdjęcia
+        name: zdjecia
+        widget: list
+        field: { label: Zdjęcie, name: zdjecie, widget: image }
+      - { label: Opis, name: opis, widget: text, required: false }
+      - { label: Data, name: data, widget: datetime, time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD", default: "{{now}}" }
+
+  # ---------------- STRONY I USTAWIENIA ----------------
+  - name: strony
+    label: Strony i ustawienia
+    files:
+      - name: ustawienia
+        label: Ustawienia strony i kontakt
+        file: content/ustawienia.json
+        format: json
+        fields:
+          - { label: Nagłówek na stronie głównej, name: hero_tytul, widget: string }
+          - { label: Opis pod nagłówkiem, name: hero_opis, widget: text }
+          - { label: O mnie, name: o_mnie, widget: markdown, required: false }
+          - label: Kontakt
+            name: kontakt
+            widget: object
+            fields:
+              - { label: Instagram (nazwa konta), name: instagram, widget: string, required: false }
+              - { label: TikTok (nazwa konta), name: tiktok, widget: string, required: false }
+              - { label: E-mail, name: email, widget: string, required: false }
+              - { label: Telefon, name: telefon, widget: string, required: false }
+              - { label: Vinted (link do profilu), name: vinted, widget: string, required: false }
+          - { label: Pokaż zakładkę „Projekty szyciowe”, name: pokaz_projekty, widget: boolean, default: false, required: false }
+      - name: zamowienia
+        label: Zamówienia i personalizacja
+        file: content/strony/zamowienia.json
+        format: json
+        fields:
+          - { label: Tytuł, name: tytul, widget: string }
+          - { label: Treść, name: tresc, widget: markdown }
+      - name: materialy
+        label: Materiały
+        file: content/strony/materialy.json
+        format: json
+        fields:
+          - { label: Tytuł, name: tytul, widget: string }
+          - { label: Treść, name: tresc, widget: markdown }
