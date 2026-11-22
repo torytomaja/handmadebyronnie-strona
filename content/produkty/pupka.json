@@ -1,0 +1,20 @@
+{
+  "tytul": "pupka",
+  "kategoria": "Inne",
+  "zdjecia": [
+    "/images/produkty/pasted-image-1795377644458.png"
+  ],
+  "opis": "pupka",
+  "cena": 999999,
+  "status": "na zamówienie",
+  "motywy": [
+    "zwierzątka i robaczki"
+  ],
+  "estetyki": [],
+  "metal": [
+    "złoto"
+  ],
+  "wymiary": "okolo 2kg",
+  "wyrozniony": false,
+  "data": "2026-11-22"
+}
