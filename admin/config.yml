@@ -37,14 +37,13 @@ collections:
       - { label: Kolczyki, field: kategoria, pattern: Kolczyki }
       - { label: Breloczki, field: kategoria, pattern: Breloczki }
       - { label: Komplety, field: kategoria, pattern: Komplety }
-      - { label: Sztuka, field: kategoria, pattern: Sztuka }
       - { label: Sprzedane, field: status, pattern: sprzedany }
     fields:
       - { label: Nazwa, name: tytul, widget: string }
       - label: Kategoria
         name: kategoria
         widget: select
-        options: [Naszyjniki, Bransoletki, Kolczyki, Breloczki, Komplety, Sztuka, Inne]
+        options: [Naszyjniki, Bransoletki, Kolczyki, Breloczki, Komplety, Inne]
         dropdown_threshold: 10
       - label: Zdjęcia
         name: zdjecia
@@ -71,7 +70,7 @@ collections:
         multiple: true
         required: false
         dropdown_threshold: 50
-        options: [kwiaty, owoce, paproć, zodiak, księżyce i słońca, zwierzątka i robaczki, abstrakcyjne, drewno]
+        options: [kwiaty, owoce, paproć, zodiak, księżyce i słońca, zwierzątka i robaczki, abstrakcyjne, drewno, sztuka]
       - label: Estetyki
         name: estetyki
         widget: select

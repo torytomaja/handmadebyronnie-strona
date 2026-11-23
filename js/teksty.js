@@ -11,9 +11,9 @@ window.TEKSTY = {
     kontakt: 'Kontakt',
     projekty: 'Projekty szyciowe',
   },
-  kategorie: ['Naszyjniki', 'Bransoletki', 'Kolczyki', 'Breloczki', 'Komplety', 'Sztuka', 'Inne'],
+  kategorie: ['Naszyjniki', 'Bransoletki', 'Kolczyki', 'Breloczki', 'Komplety', 'Inne'],
   filtry: [
-    { pole: 'motywy', nazwa: 'Motyw', kolejnosc: ['kwiaty', 'owoce', 'paproć', 'zodiak', 'księżyce i słońca', 'zwierzątka i robaczki', 'abstrakcyjne', 'drewno'] },
+    { pole: 'motywy', nazwa: 'Motyw', kolejnosc: ['kwiaty', 'owoce', 'paproć', 'zodiak', 'księżyce i słońca', 'zwierzątka i robaczki', 'abstrakcyjne', 'drewno', 'sztuka'] },
     { pole: 'estetyki', nazwa: 'Estetyki', kolejnosc: ['baśniowe', 'gry', 'anime', 'dark academia'] },
     { pole: 'metal', nazwa: 'Kolor metalu', kolejnosc: ['złoto', 'srebro'] },
     { pole: 'status', nazwa: 'Dostępność', kolejnosc: ['dostępny', 'na zamówienie', 'sprzedany'] },

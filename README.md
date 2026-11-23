@@ -50,7 +50,7 @@ Listy opcji są w dwóch plikach:
 W `admin/config.yml` szukaj tych linijek:
 
 ```yaml
-options: [Naszyjniki, Bransoletki, Kolczyki, Breloczki, Komplety, Sztuka, Inne]   # kategorie
+options: [Naszyjniki, Bransoletki, Kolczyki, Breloczki, Komplety, Inne]           # kategorie
 options: [kwiaty, owoce, paproć, zodiak, ...]                                       # motywy
 options: [baśniowe, gry, anime, dark academia]                                      # estetyki
 options: [złoto, srebro]                                                            # kolor metalu
