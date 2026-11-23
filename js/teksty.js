@@ -11,7 +11,7 @@ window.TEKSTY = {
     kontakt: 'Kontakt',
     projekty: 'Projekty szyciowe',
   },
-  kategorie: ['Naszyjniki', 'Bransoletki', 'Kolczyki', 'Breloczki', 'Komplety', 'Inne'],
+  kategorie: ['Naszyjniki', 'Bransoletki', 'Kolczyki', 'Breloczki', 'Komplety', 'Sztuka', 'Inne'],
   filtry: [
     { pole: 'motywy', nazwa: 'Motyw', kolejnosc: ['kwiaty', 'owoce', 'paproć', 'zodiak', 'księżyce i słońca', 'zwierzątka i robaczki', 'abstrakcyjne', 'drewno'] },
     { pole: 'estetyki', nazwa: 'Estetyki', kolejnosc: ['baśniowe', 'gry', 'anime', 'dark academia'] },

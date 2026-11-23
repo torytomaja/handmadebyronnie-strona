@@ -38,9 +38,62 @@ Katalog biżuterii z żywicy. Produkty dodaje się w panelu `/admin`. Nie trzeba
 
 Tak samo edytujesz teksty zakładek i dane kontaktowe („Strony i ustawienia”). Tam też włączysz zakładkę „Projekty szyciowe”.
 
-## Dodanie nowego motywu albo kategorii
+## Dodawanie i usuwanie kategorii, motywów i innych opcji
 
-Dopisz nową pozycję w `admin/config.yml`, w liście `options` odpowiedniego pola. Opcjonalnie dodaj ją też w `js/teksty.js`, jeśli ma stać w określonym miejscu na liście. Filtry na stronie tworzą się automatycznie z produktów.
+Listy opcji są w dwóch plikach:
+
+| Plik | Co robi | Kiedy zmieniać |
+|---|---|---|
+| `admin/config.yml` | jakie checkboxy i opcje widać w panelu | **zawsze** |
+| `js/teksty.js` | kolejność w menu i w filtrach na stronie | przy kategoriach zawsze, przy motywach tylko dla kolejności |
+
+W `admin/config.yml` szukaj tych linijek:
+
+```yaml
+options: [Naszyjniki, Bransoletki, Kolczyki, Breloczki, Komplety, Sztuka, Inne]   # kategorie
+options: [kwiaty, owoce, paproć, zodiak, ...]                                       # motywy
+options: [baśniowe, gry, anime, dark academia]                                      # estetyki
+options: [złoto, srebro]                                                            # kolor metalu
+```
+
+W `js/teksty.js` są odpowiadające im listy: `kategorie: [...]` oraz `kolejnosc: [...]` przy każdym filtrze.
+
+**Zasady pisowni:**
+- Nazwy oddziela się przecinkiem i spacją: `[kwiaty, owoce, grzyby]`.
+- W `config.yml` piszesz bez cudzysłowów, w `teksty.js` w apostrofach: `'grzyby'`.
+- Nazwa musi być **identyczna** w obu plikach, z wielkością liter i polskimi znakami.
+- Jeśli nazwa zawiera dwukropek albo przecinek, w `config.yml` weź ją w cudzysłów: `"sztuka: obrazy"`.
+
+### Najprościej: edycja na GitHubie w przeglądarce
+
+1. Wejdź na github.com/torytomaja/handmadebyronnie-strona i otwórz plik, np. `admin/config.yml`.
+2. Kliknij ikonę ołówka (Edit this file) w prawym górnym rogu.
+3. Dopisz albo usuń nazwę na liście.
+4. Kliknij zielony **Commit changes…**, a potem jeszcze raz **Commit changes**.
+5. Powtórz to samo w `js/teksty.js`, jeśli trzeba.
+6. Po 1–2 minutach strona i panel są zaktualizowane. W panelu odśwież stronę (F5).
+7. Na komputerze kliknij w GitHub Desktop **Fetch origin → Pull origin**, żeby mieć aktualną wersję.
+
+### Dodawanie
+
+- **Nowa kategoria** (np. „Pierścionki”): dopisz ją w `config.yml` w `options` przy polu Kategoria i w `teksty.js` w `kategorie`. Pojawi się w menu „Biżuteria – portfolio”, na stronie głównej i w panelu. Opcjonalnie dopisz linijkę w `view_filters` w `config.yml`, żeby w panelu dało się filtrować listę po tej kategorii.
+- **Nowy motyw, estetyka albo metal**: wystarczy dopisać go w `config.yml`. Na stronie filtr pojawi się sam, kiedy pierwszy produkt będzie go miał zaznaczonego. Jeśli ma stać w konkretnym miejscu listy, dopisz go też w `teksty.js` w `kolejnosc`.
+
+### Usuwanie
+
+1. **Najpierw zmień produkty.** W panelu otwórz produkty, które mają tę kategorię albo motyw, i zmień je na inne. Pusta kategoria i nieużywany motyw nic nie psują.
+2. **Potem usuń nazwę** z listy w `config.yml` i, jeśli tam jest, z `teksty.js`.
+
+Jeśli usuniesz opcję, a jakiś produkt dalej ją ma, strona się nie zepsuje: filtr dalej się pokaże dla tego produktu. W panelu przy edycji takiego produktu ta wartość może jednak wyglądać na błędną.
+
+### Zmiana nazwy
+
+Zmiana nazwy to usunięcie starej i dodanie nowej. Dodaj nową nazwę, przestaw na nią produkty w panelu, a dopiero potem usuń starą.
+
+### Kiedy coś pójdzie nie tak
+
+- Panel się nie ładuje albo pokazuje błąd konfiguracji: najpewniej literówka w `config.yml`, np. brakujący nawias `]` albo przecinek. Na GitHubie wejdź w zakładkę **History** pliku, porównaj z poprzednią wersją i popraw.
+- Strona jest pusta: najpewniej błąd w `teksty.js`, np. brakujący apostrof. Postępuj tak samo.
 
 ## Podgląd na komputerze
 
