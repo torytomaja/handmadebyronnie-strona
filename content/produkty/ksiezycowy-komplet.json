@@ -1,0 +1,24 @@
+{
+  "tytul": "księżycowy komplet",
+  "kategoria": "Komplety",
+  "zdjecia": [
+    "/images/produkty/5c353a37-9b4b-4b32-883d-959e30c554ba.jpg",
+    "/images/produkty/97652dc2-14c8-4198-afa2-29ed01b5b888.jpg",
+    "/images/produkty/819fbb1b-9e72-405b-bd61-525912a962be.jpg"
+  ],
+  "opis": "x",
+  "cena": 89,
+  "status": "dostępny",
+  "motywy": [
+    "księżyce i słońca"
+  ],
+  "estetyki": [
+    "baśniowe"
+  ],
+  "metal": [
+    "srebro"
+  ],
+  "wymiary": "na zdjeciu :)",
+  "wyrozniony": true,
+  "data": "2026-11-28"
+}
