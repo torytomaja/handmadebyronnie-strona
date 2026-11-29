@@ -5,6 +5,7 @@ backend:
   name: github
   repo: torytomaja/handmadebyronnie-strona
   branch: main
+  base_url: https://sveltia-cms-auth.bartek42na.workers.dev   # skrypt logowania na Cloudflare
 
 locale: pl
 logo_url: /images/kot.png
