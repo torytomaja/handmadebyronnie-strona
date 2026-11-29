@@ -1,0 +1,22 @@
+{
+  "tytul": "Pan kupkazpupki",
+  "kategoria": "Bransoletki",
+  "zdjecia": [
+    "/images/produkty/pasted-image-1795959856941.png"
+  ],
+  "opis": "Jestem kupkazpupki",
+  "cena": 67,
+  "status": "sprzedany",
+  "motywy": [
+    "sztuka"
+  ],
+  "estetyki": [
+    "dark academia"
+  ],
+  "metal": [
+    "srebro"
+  ],
+  "wymiary": "120cm",
+  "wyrozniony": true,
+  "data": "2026-11-29"
+}
