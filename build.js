@@ -81,3 +81,14 @@ const outFile = process.env.OUT || path.join(ROOT, 'data', 'site-data.js');
 fs.mkdirSync(path.dirname(outFile), { recursive: true });
 fs.writeFileSync(outFile, '// Plik generowany automatycznie przez build.js – nie edytuj ręcznie.\nwindow.SITE = ' + JSON.stringify(SITE) + ';\n');
 console.log(`Gotowe: ${produkty.length} produktów, ${projekty.length} projektów → ${path.relative(ROOT, outFile)}`);
+
+// Gotowa strona do publikacji trafia do folderu dist/ (z niego korzysta Cloudflare Pages).
+if (!process.env.OUT) {
+  const DIST = path.join(ROOT, 'dist');
+  fs.rmSync(DIST, { recursive: true, force: true });
+  for (const item of ['index.html', 'favicon.png', 'css', 'js', 'data', 'images', 'admin']) {
+    const src = path.join(ROOT, item);
+    if (fs.existsSync(src)) fs.cpSync(src, path.join(DIST, item), { recursive: true });
+  }
+  console.log('Strona gotowa w folderze dist/');
+}

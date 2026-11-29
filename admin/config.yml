@@ -139,6 +139,11 @@ collections:
               - { label: E-mail, name: email, widget: string, required: false }
               - { label: Telefon, name: telefon, widget: string, required: false }
               - { label: Vinted (link do profilu), name: vinted, widget: string, required: false }
+          - label: Klucz formularza kontaktowego (Web3Forms)
+            name: formularz_klucz
+            widget: string
+            required: false
+            hint: Klucz z web3forms.com. Wiadomości z formularza przychodzą na e-mail podany przy tworzeniu klucza.
           - { label: Pokaż zakładkę „Projekty szyciowe”, name: pokaz_projekty, widget: boolean, default: false, required: false }
       - name: zamowienia
         label: Zamówienia i personalizacja

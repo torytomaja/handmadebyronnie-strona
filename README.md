@@ -13,20 +13,14 @@ Katalog biżuterii z żywicy. Produkty dodaje się w panelu `/admin`. Nie trzeba
 | `content/strony/`, `content/ustawienia.json` | treść zakładek „Zamówienia”, „Materiały”, dane kontaktowe |
 | `images/` | zdjęcia i logo |
 | `admin/` | panel do dodawania produktów (Sveltia CMS) |
-| `build.js` | zbiera treści w jeden plik `data/site-data.js`; Netlify uruchamia go sam |
+| `build.js` | zbiera treści w plik `data/site-data.js` i składa gotową stronę w folderze `dist/`; Cloudflare uruchamia go sam |
 
-## Publikacja (jednorazowo, ok. 20 minut)
+## Publikacja: Cloudflare Pages (za darmo, około 500 zapisów miesięcznie)
 
-1. **GitHub:** załóż konto na github.com i utwórz nowe repozytorium, np. `handmadebyronnie`. Wgraj do niego całą zawartość tego folderu („Add file → Upload files”).
-2. **Panel:** w pliku `admin/config.yml` podmień `TWOJ-LOGIN-GITHUB/handmadebyronnie` na swój login i nazwę repozytorium.
-3. **Netlify:** załóż konto na netlify.com → „Add new project → Import an existing project” → GitHub → wybierz repozytorium. Ustawienia budowania wczytają się same z `netlify.toml`. Strona będzie pod adresem typu `coś.netlify.app`, nazwę możesz zmienić w ustawieniach.
-4. **Logowanie do panelu:**
-   - Na GitHubie: Settings → Developer settings → OAuth Apps → New OAuth App. Homepage URL to adres strony, Authorization callback URL to `https://api.netlify.com/auth/done`.
-   - Skopiuj Client ID i wygeneruj Client Secret.
-   - W Netlify: Project configuration → Access & security → OAuth → Install provider → GitHub. Wklej Client ID i Secret.
-5. **Konto dla Ronnie:** niech założy konto na GitHubie, a Ty dodaj ją w repozytorium (Settings → Collaborators).
-6. **Formularz kontaktowy:** w Netlify → Forms → włącz wykrywanie formularzy. Ustaw powiadomienia e-mail, żeby wiadomości z formularza przychodziły na Twoją skrzynkę.
-7. **Domena** (kiedy będzie): Netlify → Domain management → Add a domain.
+- **Strona:** Cloudflare Pages, połączone z tym repozytorium. Ustawienia: Build command `node build.js`, Build output directory `dist`.
+- **Logowanie do panelu:** skrypt `sveltia-cms-auth` na Cloudflare Workers i GitHub OAuth App z adresem callback `https://<adres-workera>/callback`. Adres workera jest wpisany w `admin/config.yml` jako `base_url`.
+- **Formularz kontaktowy:** Web3Forms (250 wiadomości miesięcznie za darmo). Klucz wpisuje się w panelu: Strony i ustawienia → Ustawienia strony i kontakt → Klucz formularza.
+- **Dostęp dla innych osób:** dodaj je na GitHubie w repozytorium (Settings → Collaborators). Logują się do panelu przez „Sign in with GitHub”.
 
 ## Dodawanie produktu
 

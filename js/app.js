@@ -249,11 +249,10 @@
           : `<span class="pusty">${t.doUzupelnienia}</span>`}</li>`).join('')}</ul>
       </div>
       <form class="formularz" name="kontakt" id="formularz">
-        <input type="hidden" name="form-name" value="kontakt">
-        <p class="ukryte"><label>Nie wypełniaj <input name="bot-field"></label></p>
-        <label>${t.imie}<input name="imie" autocomplete="name" required></label>
+        <p class="ukryte"><label>Nie wypełniaj <input type="checkbox" name="botcheck" tabindex="-1"></label></p>
+        <label>${t.imie}<input name="name" autocomplete="name" required></label>
         <label>${t.email}<input name="email" type="email" autocomplete="email" required></label>
-        <label>${t.wiadomosc}<textarea name="wiadomosc" required>${esc(pytanieO ? t.pytanieO(pytanieO) : '')}</textarea></label>
+        <label>${t.wiadomosc}<textarea name="message" required>${esc(pytanieO ? t.pytanieO(pytanieO) : '')}</textarea></label>
         <div><button class="btn" type="submit">${t.wyslij}</button></div>
         <p class="komunikat" id="komunikat" hidden></p>
       </form>
@@ -266,11 +265,23 @@
       e.preventDefault();
       const pokaz = (txt, blad) => { k.textContent = txt; k.hidden = false; k.classList.toggle('blad', !!blad); };
       if (S.podglad) { pokaz(t.podgladForm); return; }
+      const klucz = (U.formularz_klucz || '').trim();
+      if (!klucz) { pokaz(t.brakKlucza, true); return; }
+      const dane = Object.fromEntries(new FormData(f));
+      if (dane.botcheck) return;
+      const przycisk = f.querySelector('button[type=submit]');
+      przycisk.disabled = true;
       try {
-        const r = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(f)).toString() });
-        if (!r.ok) throw new Error(r.status);
+        const r = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ ...dane, access_key: klucz, subject: `Nowa wiadomość ze strony – ${dane.name || ''}`, from_name: T.marka, replyto: dane.email }),
+        });
+        const wynik = await r.json().catch(() => ({}));
+        if (!r.ok || wynik.success === false) throw new Error(wynik.message || r.status);
         f.reset(); pokaz(t.wyslano);
       } catch (err) { pokaz(t.blad, true); }
+      finally { przycisk.disabled = false; }
     });
   }
 

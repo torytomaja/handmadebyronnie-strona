@@ -43,6 +43,7 @@ window.TEKSTY = {
     imie: 'Imię', email: 'E-mail', wiadomosc: 'Wiadomość', wyslij: 'Wyślij wiadomość',
     wyslano: 'Dziękuję! Wiadomość dotarła – odpiszę najszybciej, jak się da.',
     blad: 'Nie udało się wysłać. Spróbuj ponownie albo napisz bezpośrednio.',
+    brakKlucza: 'Formularz nie jest jeszcze podłączony – napisz proszę bezpośrednio przez Instagram albo e-mail.',
     podgladForm: 'To podgląd – na opublikowanej stronie wiadomość trafi na Twoją skrzynkę.',
     pytanieO: t => `Dzień dobry, mam pytanie o: ${t}\n\n`,
     projektyPusto: 'Tu niedługo pojawią się projekty szyciowe i przeróbki.',
