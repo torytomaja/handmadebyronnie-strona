@@ -36,6 +36,7 @@ collections:
       - { label: Naszyjniki, field: kategoria, pattern: Naszyjniki }
       - { label: Bransoletki, field: kategoria, pattern: Bransoletki }
       - { label: Kolczyki, field: kategoria, pattern: Kolczyki }
+      - { label: Pierścionki, field: kategoria, pattern: Pierścionki }
       - { label: Breloczki, field: kategoria, pattern: Breloczki }
       - { label: Komplety, field: kategoria, pattern: Komplety }
       - { label: Sprzedane, field: status, pattern: sprzedany }
@@ -44,7 +45,7 @@ collections:
       - label: Kategoria
         name: kategoria
         widget: select
-        options: [Naszyjniki, Bransoletki, Kolczyki, Breloczki, Komplety, Inne]
+        options: [Naszyjniki, Bransoletki, Kolczyki, Pierścionki, Breloczki, Komplety, Inne]
         dropdown_threshold: 10
       - label: Zdjęcia
         name: zdjecia
