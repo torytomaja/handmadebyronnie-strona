@@ -8,13 +8,18 @@
     "/images/produkty/pasted-image-1796032590004.png",
     "/images/produkty/pasted-image-1796032737757.png"
   ],
-  "opis": "Naszyjnik z sekretnikiem w kolorze srebrnym z suszonym kwiatem niezapominajki w żywicy epoksydowej. Zawieszka i łańcuszek ze stali nierdzewnej. W środku zawieszki miejsce na dwa zdjęcia.",
+  "opis": "Naszyjnik z sekretnikiem w kolorze srebrnym z suszonym kwiatem niezapominajki w żywicy epoksydowej. Zawieszka i łańcuszek ze stali nierdzewnej. W środku zawieszki miejsce na dwa zdjęcia.\n\nJest możliwość dodania inicjałów na front zawieszki.",
   "cena": 65,
   "status": "na zamówienie",
   "motywy": [
-    "kwiaty"
+    "kwiaty",
+    "niezapominajki",
+    "serce"
   ],
-  "estetyki": [],
+  "estetyki": [
+    "delikatny",
+    "minimalizm"
+  ],
   "metal": [
     "srebro"
   ],
