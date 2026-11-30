@@ -1,0 +1,27 @@
+{
+  "tytul": "naszyjnik z sarenką w drewnie",
+  "kategoria": "Naszyjniki",
+  "zdjecia": [
+    "/images/produkty/1782878463.webp",
+    "/images/produkty/1782878463 (1).webp",
+    "/images/produkty/1782878463 (3).webp",
+    "/images/produkty/1782878463 (2).webp"
+  ],
+  "opis": "Wykonany ręcznie naszyjnik z sarenką na tle nocnego błękitnego nieba. Zawieszka z drewna i żywicy epoksydowej. Łańcuszek ze stali nierdzewnej.",
+  "cena": 65,
+  "status": "dostępny",
+  "motywy": [
+    "zwierzątka i robaczki",
+    "księżyce i słońca",
+    "drewno"
+  ],
+  "estetyki": [
+    "baśniowe"
+  ],
+  "metal": [
+    "srebro"
+  ],
+  "wymiary": "zawieszka: 3 cm średnicy, łańcuszek: 40 + 5 cm",
+  "wyrozniony": true,
+  "data": "2026-11-30"
+}
