@@ -9,7 +9,9 @@
   "opis": "Wykonany ręcznie z żywicy epoksydowej, serce otoczone cierniami na białym tle. Zawieszka oraz łańcuszek są ze stali nierdzewnej.\n\nDostępny w wersji złotej i srebrnej.",
   "cena": 49,
   "status": "dostępny",
-  "motywy": [],
+  "motywy": [
+    "serce"
+  ],
   "estetyki": [
     "dark academia"
   ],

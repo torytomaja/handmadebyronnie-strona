@@ -71,14 +71,14 @@ collections:
         multiple: true
         required: false
         dropdown_threshold: 50
-        options: [kwiaty, owoce, paproć, zodiak, księżyce i słońca, zwierzątka i robaczki, abstrakcyjne, drewno, sztuka]
-      - label: Estetyki
+        options: [anime, gry, abstrakcyjne, księżyce i słońca, kwiaty, owoce, paproć, sztuka, zodiak, zwierzątka i robaczki, serce, niezapominajki]
+      - label: Estetyka
         name: estetyki
         widget: select
         multiple: true
         required: false
         dropdown_threshold: 50
-        options: [baśniowe, gry, anime, dark academia]
+        options: [dark academia, baśniowe, Y2K, minimalizm, delikatny, vintage, goth]
       - label: Kolor metalu
         name: metal
         widget: select

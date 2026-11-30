@@ -10,10 +10,10 @@
   "opis": "Breloczek wykonany ręcznie z żywicy epoksydowej. Inspirowany Plumbobem z serii The Sims :)\n\nNiższa cena ze względu na to, że nie wyszedł idealnie (skazy widoczne na zdjęciach). Poza tym wygląda naprawdę super :D",
   "cena": 45,
   "status": "dostępny",
-  "motywy": [],
-  "estetyki": [
+  "motywy": [
     "gry"
   ],
+  "estetyki": [],
   "metal": [
     "srebro"
   ],

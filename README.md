@@ -45,8 +45,8 @@ W `admin/config.yml` szukaj tych linijek:
 
 ```yaml
 options: [Naszyjniki, Bransoletki, Kolczyki, Breloczki, Komplety, Inne]           # kategorie
-options: [kwiaty, owoce, paproć, zodiak, ...]                                       # motywy
-options: [baśniowe, gry, anime, dark academia]                                      # estetyki
+options: [anime, gry, abstrakcyjne, księżyce i słońca, ...]                          # motywy
+options: [dark academia, baśniowe, Y2K, minimalizm, ...]                             # estetyka
 options: [złoto, srebro]                                                            # kolor metalu
 ```
 

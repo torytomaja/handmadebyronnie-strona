@@ -13,8 +13,8 @@ window.TEKSTY = {
   },
   kategorie: ['Naszyjniki', 'Bransoletki', 'Kolczyki', 'Breloczki', 'Komplety', 'Inne'],
   filtry: [
-    { pole: 'motywy', nazwa: 'Motyw', kolejnosc: ['kwiaty', 'owoce', 'paproć', 'zodiak', 'księżyce i słońca', 'zwierzątka i robaczki', 'abstrakcyjne', 'drewno', 'sztuka'] },
-    { pole: 'estetyki', nazwa: 'Estetyki', kolejnosc: ['baśniowe', 'gry', 'anime', 'dark academia'] },
+    { pole: 'motywy', nazwa: 'Motyw', kolejnosc: ['anime', 'gry', 'abstrakcyjne', 'księżyce i słońca', 'kwiaty', 'owoce', 'paproć', 'sztuka', 'zodiak', 'zwierzątka i robaczki', 'serce', 'niezapominajki'] },
+    { pole: 'estetyki', nazwa: 'Estetyka', kolejnosc: ['dark academia', 'baśniowe', 'Y2K', 'minimalizm', 'delikatny', 'vintage', 'goth'] },
     { pole: 'metal', nazwa: 'Kolor metalu', kolejnosc: ['złoto', 'srebro'] },
     { pole: 'status', nazwa: 'Dostępność', kolejnosc: ['dostępny', 'na zamówienie', 'sprzedany'] },
   ],
