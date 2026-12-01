@@ -1,0 +1,25 @@
+{
+  "tytul": "breloczek - pudełeczko hello kitty sanrio",
+  "kategoria": "Breloczki",
+  "zdjecia": [
+    "/images/produkty/pasted-image-1796121941518.png",
+    "/images/produkty/pasted-image-1796122036562.png",
+    "/images/produkty/pasted-image-1796122042428.png"
+  ],
+  "opis": "Brelok typu shaker (ruchoma zawartość) z postaciami Hello Kitty i Kuromi z Sanrio.",
+  "cena": 50,
+  "status": "dostępny",
+  "motywy": [
+    "anime",
+    "zwierzątka i robaczki"
+  ],
+  "estetyki": [
+    "Y2K"
+  ],
+  "metal": [
+    "srebro"
+  ],
+  "wymiary": "pudełeczko ma ok. 5,5 x 5 cm.",
+  "wyrozniony": true,
+  "data": "2026-12-01"
+}
