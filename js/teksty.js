@@ -7,7 +7,7 @@ window.TEKSTY = {
     bizuteria: 'Biżuteria – portfolio',
     wszystko: 'Cała biżuteria',
     zamowienia: 'Zamówienia i personalizacja',
-    materialy: 'Materiały',
+    materialy: 'FAQ',
     kontakt: 'Kontakt',
     projekty: 'Projekty szyciowe',
   },

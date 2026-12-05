@@ -140,7 +140,6 @@ collections:
               - { label: TikTok (nazwa konta), name: tiktok, widget: string, required: false }
               - { label: E-mail, name: email, widget: string, required: false }
               - { label: Telefon, name: telefon, widget: string, required: false }
-              - { label: Vinted (link do profilu), name: vinted, widget: string, required: false }
           - label: Klucz formularza kontaktowego (Web3Forms)
             name: formularz_klucz
             widget: string
@@ -155,7 +154,7 @@ collections:
           - { label: Tytuł, name: tytul, widget: string }
           - { label: Treść, name: tresc, widget: markdown }
       - name: materialy
-        label: Materiały
+        label: FAQ
         file: content/strony/materialy.json
         format: json
         fields:

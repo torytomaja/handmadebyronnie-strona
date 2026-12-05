@@ -35,7 +35,7 @@
       </li>
       ${U.pokaz_projekty ? `<li><a href="#projekty">${m.projekty}</a></li>` : ''}
       <li><a href="#zamowienia">${m.zamowienia}</a></li>
-      <li><a href="#materialy">${m.materialy}</a></li>
+      <li><a href="#faq">${m.materialy}</a></li>
       <li><a href="#kontakt">${m.kontakt}</a></li>
     </ul>`;
   };
@@ -78,7 +78,6 @@
       ['TikTok', k.tiktok, v => `https://www.tiktok.com/@${v.replace(/^@/, '')}`, v => '@' + v.replace(/^@/, '')],
       ['E-mail', k.email, v => `mailto:${v}`, v => v],
       ['Telefon', k.telefon, v => `tel:${v.replace(/\s/g, '')}`, v => v],
-      ['Vinted', k.vinted, v => /^https?:/.test(v) ? v : `https://www.vinted.pl/member/${v}`, () => 'profil na Vinted'],
     ];
     return pozycje.map(([nazwa, v, href, tekst]) => ({ nazwa, v: (v || '').trim(), href, tekst }));
   };
@@ -304,7 +303,8 @@
     else if (trasa.startsWith('produkt-') && S.produkty.find(p => p.id === trasa.slice(8))) {
       const p = S.produkty.find(x => x.id === trasa.slice(8)); html = widokProdukt(p); po = () => podepnijProdukt(p); tytul = p.tytul;
     }
-    else if (trasa === 'zamowienia' || trasa === 'materialy') { html = widokTekst(trasa); tytul = T.menu[trasa]; }
+    else if (trasa === 'zamowienia') { html = widokTekst('zamowienia'); tytul = T.menu.zamowienia; }
+    else if (trasa === 'faq' || trasa === 'materialy') { html = widokTekst('materialy'); tytul = T.menu.materialy; }
     else if (trasa === 'kontakt') { html = widokKontakt(); po = podepnijKontakt; tytul = T.menu.kontakt; }
     else if (trasa === 'projekty') { html = widokProjekty(); tytul = T.menu.projekty; }
     else html = `<div class="wrap">${pusto(t.nieZnaleziono)}<p style="text-align:center"><a class="btn" href="#start">${t.wroc}</a></p></div>`;
