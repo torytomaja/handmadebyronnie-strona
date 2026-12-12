@@ -9,7 +9,9 @@
   "opis": "Naszyjnik wykonany ręcznie z żywicy epoksydowej i drewna. Łańcuszek ze stali nierdzewnej. W środku zatopione suszone kwiatuszki oraz postać Mamy Muminka z Muminków.",
   "cena": null,
   "status": "na zamówienie",
-  "motywy": [],
+  "motywy": [
+    "anime"
+  ],
   "estetyki": [
     "baśniowe"
   ],
