@@ -1,0 +1,24 @@
+{
+  "tytul": "breloczek z meduzami",
+  "kategoria": "Breloczki",
+  "zdjecia": [
+    "/images/produkty/pasted-image-1797071709788.png",
+    "/images/produkty/pasted-image-1797071763098.png"
+  ],
+  "opis": "",
+  "cena": 45,
+  "status": "sprzedany",
+  "motywy": [
+    "zwierzątka i robaczki"
+  ],
+  "estetyki": [
+    "Y2K",
+    "baśniowe"
+  ],
+  "metal": [
+    "srebro"
+  ],
+  "wymiary": "ok. 9-10 cm długości",
+  "wyrozniony": true,
+  "data": "2026-12-12"
+}
