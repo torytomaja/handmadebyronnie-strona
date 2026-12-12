@@ -10,7 +10,9 @@
   "opis": "Naszyjnik z włóczykijem wykonany ręcznie z żywicy epoksydowej. Piękna drewniana ramka oraz łańcuszek ze stali nierdzewnej. W środku zatopione suszone kwiatuszki oraz postać Włóczykija z Muminków.",
   "cena": null,
   "status": "na zamówienie",
-  "motywy": [],
+  "motywy": [
+    "anime"
+  ],
   "estetyki": [
     "baśniowe"
   ],
