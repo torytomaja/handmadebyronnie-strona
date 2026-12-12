@@ -7,9 +7,11 @@
     "/images/produkty/pasted-image-1797072437001.png"
   ],
   "opis": "Naszyjnik wykonany ręcznie z żywicy epoksydowej, drewna i suszonych kwiatów. Łańcuszek ze stali nierdzewnej. W środku zawieszki są zatopione suszone kwiatuszki oraz postać Bobka z Muminków.",
-  "cena": null,
+  "cena": 65,
   "status": "dostępny",
-  "motywy": [],
+  "motywy": [
+    "anime"
+  ],
   "estetyki": [
     "baśniowe"
   ],
