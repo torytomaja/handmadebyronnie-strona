@@ -1,0 +1,24 @@
+{
+  "tytul": "kolczyki paprotki w drewnie",
+  "kategoria": "Kolczyki",
+  "zdjecia": [
+    "/images/produkty/pasted-image-1797328920565.png",
+    "/images/produkty/pasted-image-1797328939281.png",
+    "/images/produkty/pasted-image-1797328946790.png"
+  ],
+  "opis": "Kolczyki wykonane ręcznie z żywicy. Bazy wykonane z jasnego drewna.\nW środku zatopiona miniaturowa paprotka. Bigle są wykonane z metalu, jest możliwość wymiany na stal nierdzewną.",
+  "cena": 40,
+  "status": "dostępny",
+  "motywy": [
+    "paproć"
+  ],
+  "estetyki": [
+    "vintage"
+  ],
+  "metal": [
+    "srebro"
+  ],
+  "wymiary": "na zdjęciu :)",
+  "wyrozniony": false,
+  "data": "2026-12-15"
+}
