@@ -1,13 +1,13 @@
 {
-  "tytul": "pierścionek Upadły anioł Alexandre Cabanel",
+  "tytul": "pierścionek \"Krzyk\" Edvard Munch",
   "kategoria": "Pierścionki",
   "zdjecia": [
-    "/images/produkty/pasted-image-1796040342686.png",
-    "/images/produkty/pasted-image-1796040353742.png",
-    "/images/produkty/pasted-image-1796040360884.png",
-    "/images/produkty/pasted-image-1796040369432.png"
+    "/images/produkty/pasted-image-1797600521461.png",
+    "/images/produkty/pasted-image-1797600530430.png",
+    "/images/produkty/pasted-image-1797600554445.png",
+    "/images/produkty/pasted-image-1797600537663.png"
   ],
-  "opis": "Wykonany ręcznie pierścionek z obrazem Upadły anioł malarza Alexander Cabanel. Wykonany z żywicy epoksydowej i stali nierdzewnej. Regulowany.",
+  "opis": "Wykonany ręcznie pierścionek z obrazem Krzyk Edvarda Muncha. Wykonany z żywicy epoksydowej i stali nierdzewnej. Regulowany.",
   "cena": 49,
   "status": "dostępny",
   "motywy": [
@@ -18,9 +18,9 @@
     "vintage"
   ],
   "metal": [
-    "srebro"
+    "złoto"
   ],
-  "wymiary": "",
+  "wymiary": "na zdjeciu :)",
   "wyrozniony": false,
   "data": "2026-11-30"
 }
