@@ -1,0 +1,27 @@
+{
+  "tytul": "podłużny naszyjnik z paprocią",
+  "kategoria": "Naszyjniki",
+  "zdjecia": [
+    "/images/produkty/pasted-image-1798027113273.png",
+    "/images/produkty/pasted-image-1798027124675.png",
+    "/images/produkty/pasted-image-1798027132490.png",
+    "/images/produkty/pasted-image-1798027120431.png"
+  ],
+  "opis": "",
+  "cena": 45,
+  "status": "dostępny",
+  "motywy": [
+    "paproć"
+  ],
+  "estetyki": [
+    "dark academia",
+    "goth",
+    "minimalizm"
+  ],
+  "metal": [
+    "srebro"
+  ],
+  "wymiary": "zawieszka na zdjęciu, łańcuszek 40 + 5 cm.",
+  "wyrozniony": false,
+  "data": "2026-12-23"
+}
