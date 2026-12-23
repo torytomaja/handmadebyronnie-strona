@@ -1,0 +1,27 @@
+{
+  "tytul": "naszyjnik paproć kamea",
+  "kategoria": "Naszyjniki",
+  "zdjecia": [
+    "/images/produkty/pasted-image-1798025509086.png",
+    "/images/produkty/pasted-image-1798025515761.png",
+    "/images/produkty/pasted-image-1798025519834.png",
+    "/images/produkty/pasted-image-1798025524966.png"
+  ],
+  "opis": "Naszyjnik wykonany ręcznie z żywicy epoksydowej i suszonej paproci. Łańcuszek ze stali nierdzewnej, ramka cynowana.",
+  "cena": 50,
+  "status": "dostępny",
+  "motywy": [
+    "paproć"
+  ],
+  "estetyki": [
+    "dark academia",
+    "vintage",
+    "goth"
+  ],
+  "metal": [
+    "srebro"
+  ],
+  "wymiary": "zawieszka na zdjęciu, łańcuszek 40 + 5 cm.",
+  "wyrozniony": false,
+  "data": "2026-12-23"
+}
