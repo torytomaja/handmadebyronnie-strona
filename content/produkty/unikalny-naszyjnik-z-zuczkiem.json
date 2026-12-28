@@ -1,0 +1,28 @@
+{
+  "tytul": "unikalny naszyjnik z żuczkiem",
+  "kategoria": "Naszyjniki",
+  "zdjecia": [
+    "/images/produkty/pasted-image-1798467860500.png",
+    "/images/produkty/pasted-image-1798467871217.png",
+    "/images/produkty/pasted-image-1798467886127.png",
+    "/images/produkty/pasted-image-1798467890114.png"
+  ],
+  "opis": "Wykonany ręcznie naszyjnik z żywicy epoksydowej i suszonych przeze mnie kwiatuszków. Grafika z żukiem jest wycięta z gazety z lat 80.",
+  "cena": 55,
+  "status": "dostępny",
+  "motywy": [
+    "zwierzątka i robaczki",
+    "kwiaty"
+  ],
+  "estetyki": [
+    "goth",
+    "vintage",
+    "baśniowe"
+  ],
+  "metal": [
+    "złoto"
+  ],
+  "wymiary": "na zdjęciu :)",
+  "wyrozniony": false,
+  "data": "2026-12-28"
+}
